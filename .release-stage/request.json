@@ -1,0 +1,21 @@
+{
+  "assets": {
+    "tam-edge-linux-amd64": {
+      "sha256": "e9d73b79c2706e66bf422f654442db22eafae51c578ffc61f55256c10080f2e7",
+      "size": 11296588
+    },
+    "tam-edge-linux-arm64": {
+      "sha256": "bad6cc6c5772c56d562c7874e1dd03b6795883f131e57aaf7831a230bb429644",
+      "size": 10475121
+    },
+    "tam-edge-runtime.manifest.json": {
+      "sha256": "5ceb5bc089e1a6fdc14f7717433e6f92aab79b2093cacdd004d31502494e27d6",
+      "size": 605
+    }
+  },
+  "existing": {},
+  "format": "tam-release-stage/1",
+  "kind": "runtime-candidate",
+  "repository": "radionu/tam-agent",
+  "tag": "managed-0.2.0-rc.3-e4d9f8b"
+}
