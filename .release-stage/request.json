@@ -1,0 +1,33 @@
+{
+  "assets": {
+    "bootstrap-descriptor.json": {
+      "sha256": "c804af0b2b72494665c4a9b8a598c690728b021269755505562a58438f6f09f3",
+      "size": 1316
+    },
+    "tam-edge-admin": {
+      "sha256": "c312a75096c8abcbe1af2be532d10e76a8d30e06c9bcf13a13b0ae983f007533",
+      "size": 11836650
+    },
+    "tam-edge-runtime@.service": {
+      "sha256": "52246bbebaf96c516454d57c79915a353b6ddb81ff8e6564ec686faa38015909",
+      "size": 708
+    },
+    "tam-edge-supervisor": {
+      "sha256": "d1b5d2e5f10f71bf5c2224141829863590afebb747bc418dcd53641d660f1ca1",
+      "size": 11209151
+    },
+    "tam-edge-supervisor@.service": {
+      "sha256": "85edf39962ea84cbf44bb1950b29b99bdb93612d4e2acf44864e04cdd424d7b2",
+      "size": 881
+    },
+    "tam-managed-download.py": {
+      "sha256": "cc69d382676ed8586fcc2ffec6cec57765e79402a3db60b1e055e4256cc5dc8a",
+      "size": 11138
+    }
+  },
+  "existing": {},
+  "format": "tam-release-stage/1",
+  "kind": "bootstrap",
+  "repository": "radionu/tam-agent",
+  "tag": "bootstrap-e20f86401bac7559e934ddb9280cab7738913013-arm64"
+}
