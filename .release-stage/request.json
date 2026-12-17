@@ -1,0 +1,26 @@
+{
+  "assets": {
+    "tam-edge-runtime.manifest.json.jws": {
+      "sha256": "8af9699e30638434db3cc7b01a203d9b7d71e2cd68380f0b95fbf2b2289b20d8",
+      "size": 210
+    }
+  },
+  "existing": {
+    "tam-edge-linux-amd64": {
+      "sha256": "fd598bbb6f47de20bc35e4f117a50e6c2bef0a2d2a0fc2d42e46e77caf1ab08f",
+      "size": 11296724
+    },
+    "tam-edge-linux-arm64": {
+      "sha256": "0dbaaa250eac89d9911310862f242610450ee4148948f71f28f42b058d9133f1",
+      "size": 10475033
+    },
+    "tam-edge-runtime.manifest.json": {
+      "sha256": "dd34014fe970767ac22b6a0c9d228afe95314bbd9bb976f3dd9d9774d073937b",
+      "size": 605
+    }
+  },
+  "format": "tam-release-stage/1",
+  "kind": "runtime-signature",
+  "repository": "radionu/tam-agent",
+  "tag": "managed-0.2.0-rc.4-e20f864"
+}
