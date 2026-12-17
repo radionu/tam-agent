@@ -1,5 +1,7 @@
 # TAM Agent
 
+[Linux managed Agent installation and upgrades](docs/managed/INSTALL.md) · [Release verification](docs/managed/RELEASE.md)
+
 Client software and release distribution for TAM (Telemetry, Alerting and Monitoring).
 
 ## Status
